@@ -1,0 +1,56 @@
+{
+  "manifest" : {
+    "allowedNetworkOrigins" : [
+
+    ],
+    "apiVersion" : {
+      "major" : 2,
+      "minor" : 0,
+      "preview" : 2
+    },
+    "contributions" : [
+      {
+        "configuration" : {
+          "adapter" : "resource-preview",
+          "contentOwner" : "host-native",
+          "openPolicy" : "multiple",
+          "order" : "30",
+          "privacy" : "workspace-metadata",
+          "restorationPolicy" : "opaque-handle",
+          "scope" : "window",
+          "slot" : "window.right-sidebar",
+          "systemImage" : "doc",
+          "title" : "Resource Viewer"
+        },
+        "id" : "resource-viewer",
+        "kind" : "surface",
+        "requiredGrants" : [
+          "surface.register"
+        ]
+      }
+    ],
+    "entryPoint" : "Sources/main.js",
+    "hostWarmupRequirements" : [
+
+    ],
+    "id" : "com.markdownql.resource-viewer",
+    "license" : "MIT",
+    "minimumAppVersion" : "5.0.0",
+    "name" : "Resource Viewer",
+    "publisher" : "MarkdownQL",
+    "requestedGrants" : [
+      "surface.register"
+    ],
+    "runtime" : "javascript",
+    "runtimeActivationPolicy" : "on-command",
+    "version" : "1.0.1"
+  },
+  "modulePaths" : [
+    "Sources/main.js"
+  ],
+  "resourcePaths" : [
+    "CHANGELOG.md",
+    "Evolution/change.json",
+    "Evolution/replay.json"
+  ]
+}
